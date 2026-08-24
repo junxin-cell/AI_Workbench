@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f6f4">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="个人工作台">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>个人工作台</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-dot"></span>
+        <span>个人工作台</span>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="ai">
+          <span class="nav-icon i-news"></span>
+          <span class="nav-text">
+            <span class="nav-title">AI 热点资讯</span>
+            <span class="nav-sub">每周更新 · 链接直达原文</span>
+          </span>
+        </button>
+        <button class="nav-item" data-view="english">
+          <span class="nav-icon i-english"></span>
+          <span class="nav-text">
+            <span class="nav-title">每日英文学习</span>
+            <span class="nav-sub">每天更新 · 打卡记录</span>
+          </span>
+        </button>
+        <button class="nav-item" data-view="github">
+          <span class="nav-icon i-github"></span>
+          <span class="nav-text">
+            <span class="nav-title">GitHub 热门项目</span>
+            <span class="nav-sub">每日榜单 · 仓库链接</span>
+          </span>
+        </button>
+        <button class="nav-item" data-view="accounting">
+          <span class="nav-icon i-account"></span>
+          <span class="nav-text">
+            <span class="nav-title">每日记账管理</span>
+            <span class="nav-sub">消费评分 · 月/年统计</span>
+          </span>
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="status-title">数据更新状态</div>
+        <div id="statusBox" class="status-box">读取中…</div>
+        <a href="/qr-tunnel.svg" target="_blank" rel="noopener" style="display:block;margin-top:8px;font-size:11px;color:var(--info);text-decoration:none;">📱 手机扫码访问（公网，流量可用）</a>
+        <a href="/qr.svg" target="_blank" rel="noopener" style="display:block;margin-top:4px;font-size:11px;color:var(--muted);text-decoration:none;">📱 手机扫码访问（局域网版）</a>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="content" id="content">
+        <div class="loading">加载中…</div>
+      </section>
+
+      <section class="chat">
+        <div class="chat-head" id="chatHead" title="点击展开/收起记录">
+          <span>指令记录区 <em style="font-style:normal;font-size:11px;color:var(--text-3)">本地保存 · 无需 API · 零费用</em><span class="chevron">▾</span></span>
+          <button id="clearChatBtn" class="chat-clear" title="清空记录">清空</button>
+        </div>
+        <div class="chat-messages" id="chatMessages"></div>
+        <div class="chat-input-row">
+          <input id="chatInput" type="text" placeholder="输入问题或指令，如：把本周 AI 热点存入飞书知识库" autocomplete="off">
+          <button id="chatSendBtn" class="chat-send">发送 ↗</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

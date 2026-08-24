@@ -1,0 +1,10 @@
+{
+  "updated_at": "2026-08-23T09:03:09.531Z",
+  "schedule": {
+    "start_date": "2026-08-23",
+    "days_per_article_round1": 5,
+    "days_per_article_round2": 3
+  },
+  "checkins": {},
+  "history": []
+}

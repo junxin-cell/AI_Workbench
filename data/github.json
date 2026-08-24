@@ -1,0 +1,108 @@
+{
+  "updated_at": "2026-08-23T21:55:56+08:00",
+  "period": "daily",
+  "repos": [
+    {
+      "rank": 1,
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "language": "TypeScript",
+      "stars": 454472,
+      "starsToday": null,
+      "forks": 46033
+    },
+    {
+      "rank": 2,
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 ",
+      "language": "TypeScript",
+      "stars": 387217,
+      "starsToday": null,
+      "forks": 81322
+    },
+    {
+      "rank": 3,
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "language": "Python",
+      "stars": 315611,
+      "starsToday": null,
+      "forks": 28558
+    },
+    {
+      "rank": 4,
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "language": "",
+      "stars": 314465,
+      "starsToday": null,
+      "forks": 14765
+    },
+    {
+      "rank": 5,
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "description": "The library for web and native user interfaces.",
+      "language": "JavaScript",
+      "stars": 247674,
+      "starsToday": null,
+      "forks": 51249
+    },
+    {
+      "rank": 6,
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "description": "Linux kernel source tree",
+      "language": "C",
+      "stars": 243934,
+      "starsToday": null,
+      "forks": 64044
+    },
+    {
+      "rank": 7,
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 234677,
+      "starsToday": null,
+      "forks": 47250
+    },
+    {
+      "rank": 8,
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": 202066,
+      "starsToday": null,
+      "forks": 60321
+    },
+    {
+      "rank": 9,
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "language": "TypeScript",
+      "stars": 200549,
+      "starsToday": null,
+      "forks": 25919
+    },
+    {
+      "rank": 10,
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "language": "C++",
+      "stars": 197367,
+      "starsToday": null,
+      "forks": 76109
+    }
+  ],
+  "checkins": {},
+  "last_refresh_checkin": "2026-08-22"
+}
